@@ -1,5 +1,7 @@
 import { useEffect, useState } from 'react';
 import './App.css';
+import './Premium.css';
+import ClinicWebsite from './ClinicWebsite';
 
 const Icon = ({ name, size = 22 }) => {
   const icons = {
@@ -27,11 +29,11 @@ const services = [
 ];
 
 const doctors = [
-  { name: 'Dr. Maya Chen', role: 'Cosmetic & Restorative Dentist', image: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=700&q=85' },
-  { name: 'Dr. Ethan Brooks', role: 'Dental Implant Specialist', image: 'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=700&q=85' },
+  { name: 'Dr. Sakeena Kittur', role: 'Cosmetic & Restorative Dentist', image: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=700&q=85' },
+  { name: 'Dr. Qizra Kittur', role: 'Dental Implant Specialist', image: 'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=700&q=85' },
 ];
 
-function App() {
+export function LegacyApp() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [bookingOpen, setBookingOpen] = useState(false);
   const [submitted, setSubmitted] = useState(false);
@@ -195,6 +197,10 @@ function App() {
       )}
     </div>
   );
+}
+
+function App() {
+  return <ClinicWebsite />;
 }
 
 export default App;
