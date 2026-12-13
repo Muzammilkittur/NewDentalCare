@@ -1,7 +1,7 @@
 {
   "name": "newdentalcare",
   "version": "0.1.0",
-  "homepage": "https://newdentalcare.com",
+  "homepage": "https://muzammilkittur.github.io/NewDentalCare",
   "private": true,
   "dependencies": {
     "@testing-library/dom": "^10.4.2",
