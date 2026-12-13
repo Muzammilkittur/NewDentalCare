@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/NewDentalCare/static/css/main.544cc12d.css",
+    "main.js": "/NewDentalCare/static/js/main.5b247c1c.js",
+    "static/js/453.29e66417.chunk.js": "/NewDentalCare/static/js/453.29e66417.chunk.js",
+    "index.html": "/NewDentalCare/index.html",
+    "main.544cc12d.css.map": "/NewDentalCare/static/css/main.544cc12d.css.map",
+    "main.5b247c1c.js.map": "/NewDentalCare/static/js/main.5b247c1c.js.map",
+    "453.29e66417.chunk.js.map": "/NewDentalCare/static/js/453.29e66417.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.544cc12d.css",
+    "static/js/main.5b247c1c.js"
+  ]
+}

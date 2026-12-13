@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="New Dental Care">
+  <defs>
+    <linearGradient id="body" x1="18" y1="10" x2="108" y2="118" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#35c1dd"/>
+      <stop offset="0.48" stop-color="#087fa0"/>
+      <stop offset="1" stop-color="#123d82"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="32" y1="20" x2="72" y2="88">
+      <stop stop-color="#fff" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#aaf5ff" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <path d="M64 7c-14 0-22 4-32 10-12 7-17 19-13 34 4 15 13 21 16 38 3 18 8 34 19 32 8-2 7-18 10-29 2-8 7-14 0-14s-2 6-4 14c-3 11-2 27-10 29-11 2-16-14-19-32-3-17-12-23-16-38-4-15 1-27 13-34C38 11 46 7 60 7c5 0 9 1 14 3-2 0-4 1-6 3-4-3-8-6-4-6Z" fill="url(#body)"/>
+  <path d="M64 8c-8 0-15 2-22 6 9-1 18 2 24 8 7-6 16-10 25-9-7-5-14-5-27-5Z" fill="#1b9bbd"/>
+  <path d="M34 29c8-10 20-12 30-6-10 1-18 7-21 16-5 13-2 25 4 34-10-7-18-15-18-27 0-7 2-12 5-17Z" fill="url(#shine)"/>
+  <path d="M91 24c10 6 14 15 12 27-2 12-10 20-17 26 2-9 1-20-3-29-4-10-2-18 8-24Z" fill="#08799f" opacity="0.7"/>
+  <ellipse cx="64" cy="116" rx="25" ry="5" fill="#b9edf5" opacity="0.28"/>
+</svg>
