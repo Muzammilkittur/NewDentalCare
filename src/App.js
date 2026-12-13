@@ -48,10 +48,6 @@ function App() {
     setBookingOpen(true);
   };
 
-  const submitBooking = (event) => {
-    event.preventEvent?.();
-  };
-
   return (
     <div className="site-shell">
       <header className="topbar">
@@ -149,7 +145,7 @@ function App() {
 
         <section className="team-section" id="team">
           <div className="section-heading">
-            <div><div class="eyebrow"><span /> Meet the team</div><h2>People who care<br />about your smile.</h2></div>
+            <div><div className="eyebrow"><span /> Meet the team</div><h2>People who care<br />about your smile.</h2></div>
           </div>
           <div className="doctor-grid">
             {doctors.map((doctor) => (
