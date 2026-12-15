@@ -3,9 +3,10 @@ import { useEffect, useState } from 'react';
 export const CLINIC = {
   name: 'New Dental Care',
   location: 'Dharwad, Karnataka, India',
-  phoneDisplay: '+91 XXXXX XXXXX',
-  phoneLink: '919999999999',
-  whatsappNumber: '919999999999',
+  phoneDisplay: '+91 89702 44818',
+  phoneLink: '+918970244818',
+  whatsappNumber: '918970244818',
+  mapLink: 'https://share.google/pGyw6XwU2RHnoF5wb',
   instagram: 'https://instagram.com/',
   timings: 'Mon–Sat: 10:30 AM–1:30 PM & 6:30 PM–8:30 PM',
 };
@@ -216,7 +217,7 @@ export default function ClinicWebsite() {
             </div>
             <button className="ndc-button white" onClick={() => openBooking()}><Icon name="calendar"/> Request appointment</button>
           </div>
-          <div className="ndc-map"><iframe title="New Dental Care location in Dharwad" src="https://www.google.com/maps?q=Dharwad,Karnataka,India&z=13&output=embed" loading="lazy" referrerPolicy="no-referrer-when-downgrade"/></div>
+          <div className="ndc-map"><a className="ndc-map-link" href={CLINIC.mapLink} target="_blank" rel="noreferrer" aria-label="Open New Dental Care location in Google Maps"><span><Icon name="pin" size={30}/></span><strong>Open location in Google Maps</strong><small>Get directions to New Dental Care</small></a></div>
         </section>
       </main>
 
